@@ -1,0 +1,48 @@
+📝 Dataset Summary
+This synthetic dataset simulates real-world HR and employee management data with common data quality issues intentionally introduced. It is designed for practicing data cleaning, transformation, exploratory analysis, and preprocessing for data visualisation and machine learning.
+
+The dataset contains over 1,000 rows and 13 columns, including employee information such as names, department-region combinations, contact details, status, salaries, and performance scores. It includes examples of:
+
+Duplicates
+
+Missing values
+
+Inconsistent date formats
+
+Erroneous entries (e.g., non-numeric salary values)
+
+Compound columns (e.g., "Department_Region" like "Cloud Tech-Texas" that can be split)
+
+📁 Columns Included
+Employee_ID: Unique synthetic ID (e.g., EMP1001)
+
+First_Name, Last_Name: Randomly generated personal names
+
+Name: Full name (may be redundant with first/last)
+
+Age: Includes missing values
+
+Department_Region: Compound column (e.g., "HR-Florida")
+
+Status: Employee status (Active, Inactive, Pending)
+
+Join_Date: Inconsistent format (YYYY/MM/DD)
+
+Salary: Includes invalid entries (e.g., "N/A")
+
+Email, Phone: Synthetic contact information
+
+Performance_Score: Categorical performance rating
+
+Remote_Work: Boolean flag (True/False)
+
+🔍 Use Cases
+Data cleaning and preprocessing exercises
+
+Feature engineering practice
+
+Exploratory Data Analysis (EDA)
+
+Teaching data wrangling and transformation
+
+Testing ML pipelines on imperfect data
